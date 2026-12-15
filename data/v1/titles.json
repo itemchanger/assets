@@ -5847,6 +5847,22 @@
   "Text": "UNSTOPPABLE {Train}",
   "Category": "AuraFarmer"
  },
+ "HAT_TRICK": {
+  "Text": "HAT TRICK",
+  "Category": ""
+ },
+ "MAGICIAN": {
+  "Text": "MAGICIAN",
+  "Category": ""
+ },
+ "ILLUSIONIST": {
+  "Text": "ILLUSIONIST",
+  "Category": ""
+ },
+ "MAD_HATTER": {
+  "Text": "MAD HATTER",
+  "Category": ""
+ },
  "S24_MVP_TRACKER": {
   "Text": "S24 MVPs: {StatValue}",
   "Category": "StatTitleThreshold0",
@@ -5869,6 +5885,10 @@
  },
  "Okay_Boomer": {
   "Text": "Okay Boomer",
+  "Category": ""
+ },
+ "Triple_Threat": {
+  "Text": "Triple Threat",
   "Category": ""
  },
  "P5_TAKE_YOUR_HEART": {
@@ -6198,5 +6218,365 @@
  "Pentathlon_24_SuperSonicLegend_2": {
   "Text": "S24 {Legend} Pentathlon Winner",
   "Category": "AutoTour_CompletedSuperSonicLegend_2"
+ },
+ "Champion_Gamer": {
+  "Text": "Champion Gamer",
+  "Category": "Community_Spotlight"
+ },
+ "Champion_Gamer_Creator": {
+  "Text": "Champion Gamer",
+  "Category": "Community_Spotlight_Creator"
+ },
+ "SE_FlipReset": {
+  "Text": "I CAN FLIP RESET {FlipReset}",
+  "Category": "AuraFarmer"
+ },
+ "RLCS_Club_2026_KickOff_Contender": {
+  "Text": "RLCS Club Kick-Off Contender '26",
+  "Category": "RLCS_Champion"
+ },
+ "RLCS_Club_2026_KickOff_Champion": {
+  "Text": "RLCS Club Kick-Off Champion '26",
+  "Category": "RLCS_Champion"
+ },
+ "RLCS_Club_2027_Championship_Contender": {
+  "Text": "RLCS Club Championship Contender '27",
+  "Category": "RLCS_Champion"
+ },
+ "RLCS_Club_2027_Championship_Champion": {
+  "Text": "RLCS Club Championship Champion '27",
+  "Category": "RLCS_Champion"
+ },
+ "RLCS_CLUB_KICKOFF_2026_ATTENDEE": {
+  "Text": "RLCS Club Kick-Off Attendee '26",
+  "Category": "Community_Spotlight"
+ },
+ "RLCS_CLUB_CHAMPIONSHIP_2027_ATTENDEE": {
+  "Text": "RLCS Club Championship Attendee '27",
+  "Category": "Community_Spotlight"
+ },
+ "CHILL_OUT": {
+  "Text": "CHILL OUT",
+  "Category": ""
+ },
+ "1_of_1": {
+  "Text": "1 OF 1",
+  "Category": ""
+ },
+ "No_Introduction_Needed": {
+  "Text": "NO INTRODUCTION NEEDED",
+  "Category": ""
+ },
+ "Himothy": {
+  "Text": "HIMOTHY",
+  "Category": ""
+ },
+ "RP_S25_FreeTitle01": {
+  "Text": "Mythical",
+  "Category": ""
+ },
+ "RP_S25_PremiumTitle01": {
+  "Text": "Ball Hawk",
+  "Category": ""
+ },
+ "RP_S25_PremiumTitle02": {
+  "Text": "Daredevil",
+  "Category": ""
+ },
+ "S24_3v3_TopRank_100": {
+  "Text": "S24 3V3 TOP 100",
+  "Category": "TopRank_Purple"
+ },
+ "S24_3v3_TopRank_50": {
+  "Text": "S24 3V3 TOP 50",
+  "Category": "TopRank_Purple"
+ },
+ "S24_3v3_TopRank_25": {
+  "Text": "S24 3V3 TOP 25",
+  "Category": "TopRank_Purple"
+ },
+ "S24_3v3_TopRank_10": {
+  "Text": "S24 3V3 TOP 10",
+  "Category": "TopRank_Purple"
+ },
+ "S24_3v3_TopRank_1": {
+  "Text": "S24 3V3 GLOBAL #1",
+  "Category": "TopRank_YellowAndPurple"
+ },
+ "S24_2v2_TopRank_100": {
+  "Text": "S24 2V2 TOP 100",
+  "Category": "TopRank_Purple"
+ },
+ "S24_2v2_TopRank_50": {
+  "Text": "S24 2V2 TOP 50",
+  "Category": "TopRank_Purple"
+ },
+ "S24_2v2_TopRank_25": {
+  "Text": "S24 2V2 TOP 25",
+  "Category": "TopRank_Purple"
+ },
+ "S24_2v2_TopRank_10": {
+  "Text": "S24 2V2 TOP 10",
+  "Category": "TopRank_Purple"
+ },
+ "S24_2v2_TopRank_1": {
+  "Text": "S24 2V2 GLOBAL #1",
+  "Category": "TopRank_YellowAndPurple"
+ },
+ "S24_1v1_TopRank_100": {
+  "Text": "S24 1V1 TOP 100",
+  "Category": "TopRank_Purple"
+ },
+ "S24_1v1_TopRank_50": {
+  "Text": "S24 1V1 TOP 50",
+  "Category": "TopRank_Purple"
+ },
+ "S24_1v1_TopRank_25": {
+  "Text": "S24 1V1 TOP 25",
+  "Category": "TopRank_Purple"
+ },
+ "S24_1v1_TopRank_10": {
+  "Text": "S24 1V1 TOP 10",
+  "Category": "TopRank_Purple"
+ },
+ "S24_1v1_TopRank_1": {
+  "Text": "S24 1V1 GLOBAL #1",
+  "Category": "TopRank_YellowAndPurple"
+ },
+ "RocketRivalry_S25_Team1": {
+  "Text": "Sangre Caliente",
+  "Category": "Community_Spotlight"
+ },
+ "RocketRivalry_S25_Team1_Creator": {
+  "Text": "Sangre Caliente",
+  "Category": "Community_Spotlight_Creator"
+ },
+ "RocketRivalry_S25_Team2": {
+  "Text": "No Luck Just Skill",
+  "Category": "Community_Spotlight"
+ },
+ "RocketRivalry_S25_Team2_Creator": {
+  "Text": "No Luck Just Skill",
+  "Category": "Community_Spotlight_Creator"
+ },
+ "RocketRivalry_S25_Team3": {
+  "Text": "Future SSL",
+  "Category": "Community_Spotlight"
+ },
+ "RocketRivalry_S25_Team3_Creator": {
+  "Text": "Future SSL",
+  "Category": "Community_Spotlight_Creator"
+ },
+ "RocketRivalry_S25_Team4": {
+  "Text": "NA > EU",
+  "Category": "Community_Spotlight"
+ },
+ "RocketRivalry_S25_Team4_Creator": {
+  "Text": "NA > EU",
+  "Category": "Community_Spotlight_Creator"
+ },
+ "RocketRivalry_S25_Team5": {
+  "Text": "Lil Step Bro",
+  "Category": "Community_Spotlight"
+ },
+ "RocketRivalry_S25_Team5_Creator": {
+  "Text": "Lil Step Bro",
+  "Category": "Community_Spotlight_Creator"
+ },
+ "RocketRivalry_S25_Team6": {
+  "Text": "Too Fast to Read",
+  "Category": "Community_Spotlight"
+ },
+ "RocketRivalry_S25_Team6_Creator": {
+  "Text": "Too Fast to Read",
+  "Category": "Community_Spotlight_Creator"
+ },
+ "I_Am_Rocket_League": {
+  "Text": "I AM ROCKET LEAGUE {RLShieldLogo}",
+  "Category": "AuraFarmer"
+ },
+ "AutoTour_25_Bronze_1": {
+  "Text": "S25 {Bronze} Tournament Winner",
+  "Category": ""
+ },
+ "AutoTour_25_Bronze_2": {
+  "Text": "S25 {Bronze} Tournament Winner",
+  "Category": "AutoTour_Completed"
+ },
+ "AutoTour_25_Silver_1": {
+  "Text": "S25 {Silver} Tournament Winner",
+  "Category": ""
+ },
+ "AutoTour_25_Silver_2": {
+  "Text": "S25 {Silver} Tournament Winner",
+  "Category": "AutoTour_Completed"
+ },
+ "AutoTour_25_Gold_1": {
+  "Text": "S25 {Gold} Tournament Winner",
+  "Category": ""
+ },
+ "AutoTour_25_Gold_2": {
+  "Text": "S25 {Gold} Tournament Winner",
+  "Category": "AutoTour_Completed"
+ },
+ "AutoTour_25_Platinum_1": {
+  "Text": "S25 {Platinum} Tournament Winner",
+  "Category": ""
+ },
+ "AutoTour_25_Platinum_2": {
+  "Text": "S25 {Platinum} Tournament Winner",
+  "Category": "AutoTour_Completed"
+ },
+ "AutoTour_25_Diamond_1": {
+  "Text": "S25 {Diamond} Tournament Winner",
+  "Category": ""
+ },
+ "AutoTour_25_Diamond_2": {
+  "Text": "S25 {Diamond} Tournament Winner",
+  "Category": "AutoTour_Completed"
+ },
+ "AutoTour_25_Champion_1": {
+  "Text": "S25 {Champion} Tournament Winner",
+  "Category": ""
+ },
+ "AutoTour_25_Champion_2": {
+  "Text": "S25 {Champion} Tournament Winner",
+  "Category": "AutoTour_Completed"
+ },
+ "AutoTour_25_GrandChampion_1": {
+  "Text": "S25 {GrandChampion} Tournament Winner",
+  "Category": ""
+ },
+ "AutoTour_25_GrandChampion_2": {
+  "Text": "S25 {GrandChampion} Tournament Winner",
+  "Category": "AutoTour_CompletedGC"
+ },
+ "AutoTour_25_SuperSonicLegend_1": {
+  "Text": "S25 {Legend} Tournament Winner",
+  "Category": "AutoTour_CompletedSuperSonicLegend_1"
+ },
+ "AutoTour_25_SuperSonicLegend_2": {
+  "Text": "S25 {Legend} Tournament Winner",
+  "Category": "AutoTour_CompletedSuperSonicLegend_2"
+ },
+ "Pentathlon_25_Bronze_1": {
+  "Text": "S25 {Bronze} Pentathlon Winner",
+  "Category": ""
+ },
+ "Pentathlon_25_Bronze_2": {
+  "Text": "S25 {Bronze} Pentathlon Winner",
+  "Category": "AutoTour_Completed"
+ },
+ "Pentathlon_25_Silver_1": {
+  "Text": "S25 {Silver} Pentathlon Winner",
+  "Category": ""
+ },
+ "Pentathlon_25_Silver_2": {
+  "Text": "S25 {Silver} Pentathlon Winner",
+  "Category": "AutoTour_Completed"
+ },
+ "Pentathlon_25_Gold_1": {
+  "Text": "S25 {Gold} Pentathlon Winner",
+  "Category": ""
+ },
+ "Pentathlon_25_Gold_2": {
+  "Text": "S25 {Gold} Pentathlon Winner",
+  "Category": "AutoTour_Completed"
+ },
+ "Pentathlon_25_Platinum_1": {
+  "Text": "S25 {Platinum} Pentathlon Winner",
+  "Category": ""
+ },
+ "Pentathlon_25_Platinum_2": {
+  "Text": "S25 {Platinum} Pentathlon Winner",
+  "Category": "AutoTour_Completed"
+ },
+ "Pentathlon_25_Diamond_1": {
+  "Text": "S25 {Diamond} Pentathlon Winner",
+  "Category": ""
+ },
+ "Pentathlon_25_Diamond_2": {
+  "Text": "S25 {Diamond} Pentathlon Winner",
+  "Category": "AutoTour_Completed"
+ },
+ "Pentathlon_25_Champion_1": {
+  "Text": "S25 {Champion} Pentathlon Winner",
+  "Category": ""
+ },
+ "Pentathlon_25_Champion_2": {
+  "Text": "S25 {Champion} Pentathlon Winner",
+  "Category": "AutoTour_Completed"
+ },
+ "Pentathlon_25_GrandChampion_1": {
+  "Text": "S25 {GrandChampion} Pentathlon Winner",
+  "Category": ""
+ },
+ "Pentathlon_25_GrandChampion_2": {
+  "Text": "S25 {GrandChampion} Pentathlon Winner",
+  "Category": "AutoTour_CompletedGC"
+ },
+ "Pentathlon_25_SuperSonicLegend_1": {
+  "Text": "S25 {Legend} Pentathlon Winner",
+  "Category": "AutoTour_CompletedSuperSonicLegend_1"
+ },
+ "Pentathlon_25_SuperSonicLegend_2": {
+  "Text": "S25 {Legend} Pentathlon Winner",
+  "Category": "AutoTour_CompletedSuperSonicLegend_2"
+ },
+ "S38_SSL_Heetseeker": {
+  "Text": "S24 SUPER SEEKING LEGEND",
+  "Category": "SZN_1_White"
+ },
+ "S38_SSL_Dropshot": {
+  "Text": "S24 Tile Annihilator",
+  "Category": "SZN_1_White"
+ },
+ "S38_SSL_Hoops": {
+  "Text": "S24 Legendary Baller",
+  "Category": "SZN_1_White"
+ },
+ "S38_SSL_Snowday": {
+  "Text": "S24 Ice Titan",
+  "Category": "SZN_1_White"
+ },
+ "S38_SSL_Rumble": {
+  "Text": "S24 RNGenius",
+  "Category": "SZN_1_White"
+ },
+ "S38_SuperSonic_Legend": {
+  "Text": "S24 Supersonic Legend",
+  "Category": "SZN_1_White"
+ },
+ "S38_Grand_Champion_Heatseeker": {
+  "Text": "S24 HEATSEEKER ACE",
+  "Category": "SZN_1_Red"
+ },
+ "S38_Grand_Champion_Dropshot": {
+  "Text": "S24 Floor Destroyer",
+  "Category": "SZN_1_Red"
+ },
+ "S38_Grand_Champion_Hoops": {
+  "Text": "S24 Dunk Master",
+  "Category": "SZN_1_Red"
+ },
+ "S38_Grand_Champion_Snowday": {
+  "Text": "S24 Blizzard Wizard",
+  "Category": "SZN_1_Red"
+ },
+ "S38_Grand_Champion_Rumble": {
+  "Text": "S24 RNG Champ",
+  "Category": "SZN_1_Red"
+ },
+ "S38_Grand_Champion": {
+  "Text": "S24 Grand Champion",
+  "Category": "SZN_1_Red"
+ },
+ "Get_Up_And_Get_Loud": {
+  "Text": "GET UP AND GET LOUD",
+  "Category": "Community_Spotlight"
+ },
+ "Get_Up_And_Get_Loud_Creator": {
+  "Text": "GET UP AND GET LOUD",
+  "Category": "Community_Spotlight_Creator"
  }
 }

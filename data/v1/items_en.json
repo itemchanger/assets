@@ -14884,7 +14884,7 @@
 		"AssetPath": "wheel_peppermint.wheel_peppermint",
 		"ID": 2441,
 		"Product": "Peppermint",
-		"Quality": "VeryRare",
+		"Quality": "Limited",
 		"Slot": "Wheels",
 		"Slot Index": 2,
 		"UnlockMethod": "UnlockMethod_Online"
@@ -32144,7 +32144,7 @@
 		"AssetPath": "antenna_snobro.antenna_snobro",
 		"ID": 4961,
 		"Product": "Mr. Floeberg",
-		"Quality": "Uncommon",
+		"Quality": "Limited",
 		"Slot": "Antenna",
 		"Slot Index": 4,
 		"UnlockMethod": "UnlockMethod_Online"
@@ -39970,6 +39970,16 @@
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
+		"AssetPackageName": "skin_mustardwave",
+		"AssetPath": "skin_mustardwave.skin_mustardwave",
+		"ID": 5984,
+		"Product": "Serrated Flow",
+		"Quality": "Limited",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
 		"AssetPackageName": "Wheel_Bing_Wireframe",
 		"AssetPath": "Wheel_Bing_Wireframe.Wheel_Bing_Wireframe",
 		"ID": 5985,
@@ -41723,7 +41733,7 @@
 		"AssetPackageName": "wheel_maple_b",
 		"AssetPath": "wheel_maple_b.wheel_maple_b",
 		"ID": 6207,
-		"Product": "Jurassic Jeep® Wrangler",
+		"Product": "Jurassic Jeep® Wrangler - Tour",
 		"Quality": "Import",
 		"Slot": "Wheels",
 		"Slot Index": 2,
@@ -49463,7 +49473,7 @@
 		"AssetPackageName": "skin_Fireworks_Holofoil",
 		"AssetPath": "skin_Fireworks_Holofoil.skin_Fireworks_Holofoil",
 		"ID": 7375,
-		"Product": "Fireworks (Multichrome)",
+		"Product": "Fireworks: Multichrome",
 		"Quality": "Limited",
 		"Slot": "Decal",
 		"Slot Index": 1,
@@ -61293,7 +61303,7 @@
 		"AssetPackageName": "body_dub_t1",
 		"AssetPath": "body_dub_t1.body_dub_t1",
 		"ID": 8806,
-		"Product": "Volkswagen Golf GTI",
+		"Product": "Volkswagen Golf II GTI",
 		"Quality": "Limited",
 		"Slot": "Body",
 		"Slot Index": 0,
@@ -61303,7 +61313,7 @@
 		"AssetPackageName": "body_dub_t2",
 		"AssetPath": "body_dub_t2.body_dub_t2",
 		"ID": 8807,
-		"Product": "Volkswagen Golf GTI RLE",
+		"Product": "Volkswagen Golf II GTI RLE",
 		"Quality": "Limited",
 		"Slot": "Body",
 		"Slot Index": 0,
@@ -61633,7 +61643,7 @@
 		"AssetPackageName": "skin_dub_huntress_tierall",
 		"AssetPath": "skin_dub_huntress_tierall.skin_dub_huntress_tierall",
 		"ID": 8845,
-		"Product": "Volkswagen Golf GTI: Huntress",
+		"Product": "Volkswagen Golf II GTI: Huntress",
 		"Quality": "Limited",
 		"Slot": "Decal",
 		"Slot Index": 1,
@@ -61733,7 +61743,7 @@
 		"AssetPackageName": "wheel_dub_t1",
 		"AssetPath": "wheel_dub_t1.wheel_dub_t1",
 		"ID": 8856,
-		"Product": "Volkswagen Golf GTI",
+		"Product": "Volkswagen Golf II GTI",
 		"Quality": "Limited",
 		"Slot": "Wheels",
 		"Slot Index": 2,
@@ -61993,7 +62003,7 @@
 		"AssetPackageName": "skin_dub_flames_tierall",
 		"AssetPath": "skin_dub_flames_tierall.skin_dub_flames_tierall",
 		"ID": 8885,
-		"Product": "Volkswagen Golf GTI: Flames",
+		"Product": "Volkswagen Golf II GTI: Flames",
 		"Quality": "Common",
 		"Slot": "Decal",
 		"Slot Index": 1,
@@ -62003,7 +62013,7 @@
 		"AssetPackageName": "skin_dub_lightning_tierall",
 		"AssetPath": "skin_dub_lightning_tierall.skin_dub_lightning_tierall",
 		"ID": 8886,
-		"Product": "Volkswagen Golf GTI: Lightning",
+		"Product": "Volkswagen Golf II GTI: Lightning",
 		"Quality": "Common",
 		"Slot": "Decal",
 		"Slot Index": 1,
@@ -62013,7 +62023,7 @@
 		"AssetPackageName": "skin_dub_stripes_tierall",
 		"AssetPath": "skin_dub_stripes_tierall.skin_dub_stripes_tierall",
 		"ID": 8887,
-		"Product": "Volkswagen Golf GTI: Stripes",
+		"Product": "Volkswagen Golf II GTI: Stripes",
 		"Quality": "Common",
 		"Slot": "Decal",
 		"Slot Index": 1,
@@ -62023,7 +62033,7 @@
 		"AssetPackageName": "skin_dub_wings_tierall",
 		"AssetPath": "skin_dub_wings_tierall.skin_dub_wings_tierall",
 		"ID": 8888,
-		"Product": "Volkswagen Golf GTI: Wings",
+		"Product": "Volkswagen Golf II GTI: Wings",
 		"Quality": "Common",
 		"Slot": "Decal",
 		"Slot Index": 1,
@@ -62033,7 +62043,7 @@
 		"AssetPackageName": "skin_dub_kingsnake_tierall",
 		"AssetPath": "skin_dub_kingsnake_tierall.skin_dub_kingsnake_tierall",
 		"ID": 8889,
-		"Product": "Volkswagen Golf GTI: Team Kingsnake",
+		"Product": "Volkswagen Golf II GTI: Team Kingsnake",
 		"Quality": "Limited",
 		"Slot": "Decal",
 		"Slot Index": 1,
@@ -62043,7 +62053,7 @@
 		"AssetPackageName": "skin_dub_ten_tierall",
 		"AssetPath": "skin_dub_ten_tierall.skin_dub_ten_tierall",
 		"ID": 8890,
-		"Product": "Volkswagen Golf GTI: Track Ready",
+		"Product": "Volkswagen Golf II GTI: Track Ready",
 		"Quality": "Limited",
 		"Slot": "Decal",
 		"Slot Index": 1,
@@ -62053,7 +62063,7 @@
 		"AssetPackageName": "wheel_dub_t2",
 		"AssetPath": "wheel_dub_t2.wheel_dub_t2",
 		"ID": 8891,
-		"Product": "Volkswagen Golf GTI RLE",
+		"Product": "Volkswagen Golf II GTI RLE",
 		"Quality": "Limited",
 		"Slot": "Wheels",
 		"Slot Index": 2,
@@ -62273,7 +62283,7 @@
 		"AssetPackageName": "playerbanner_dub",
 		"AssetPath": "playerbanner_dub.playerbanner_dub",
 		"ID": 8926,
-		"Product": "Volkswagen Golf GTI",
+		"Product": "Volkswagen Golf II GTI",
 		"Quality": "Limited",
 		"Slot": "Player Banner",
 		"Slot Index": 16,
@@ -62303,7 +62313,7 @@
 		"AssetPackageName": "engineaudio_dub",
 		"AssetPath": "engineaudio_dub.engineaudio_dub",
 		"ID": 8935,
-		"Product": "Volkswagen Golf GTI",
+		"Product": "Volkswagen Golf II GTI",
 		"Quality": "Common",
 		"Slot": "Engine Audio",
 		"Slot Index": 13,
@@ -62313,7 +62323,7 @@
 		"AssetPackageName": "engineaudio_dub_t2",
 		"AssetPath": "engineaudio_dub_t2.engineaudio_dub_t2",
 		"ID": 8936,
-		"Product": "Volkswagen Golf GTI RLE",
+		"Product": "Volkswagen Golf II GTI RLE",
 		"Quality": "Common",
 		"Slot": "Engine Audio",
 		"Slot Index": 13,
@@ -66830,6 +66840,16 @@
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
+		"AssetPackageName": "skin_backfire_cobra",
+		"AssetPath": "skin_backfire_cobra.skin_backfire_cobra",
+		"ID": 9584,
+		"Product": "Backfire: Cobra",
+		"Quality": "Limited",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
 		"AssetPackageName": "Skin_Spark_Black_Widow",
 		"AssetPath": "Skin_Spark_Black_Widow.Skin_Spark_Black_Widow",
 		"ID": 9585,
@@ -71020,6 +71040,16 @@
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
+		"AssetPackageName": "boost_stylized_lightning",
+		"AssetPath": "boost_stylized_lightning.FX.boost_stylized_lightning",
+		"ID": 10186,
+		"Product": "Ball Lightning",
+		"Quality": "Common",
+		"Slot": "Rocket Boost",
+		"Slot Index": 3,
+		"UnlockMethod": "UnlockMethod_Default"
+	},
+	{
 		"AssetPackageName": "wheel_rl72_holographic",
 		"AssetPath": "wheel_rl72_holographic.wheel_rl72_holographic",
 		"ID": 10188,
@@ -74415,6 +74445,16 @@
 		"ID": 10649,
 		"Product": "Mystic Fade",
 		"Quality": "Import",
+		"Slot": "Rocket Boost",
+		"Slot Index": 3,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "boost_yolk",
+		"AssetPath": "boost_yolk.boost_yolk",
+		"ID": 10650,
+		"Product": "Eggshaust",
+		"Quality": "Limited",
 		"Slot": "Rocket Boost",
 		"Slot Index": 3,
 		"UnlockMethod": "UnlockMethod_Online"
@@ -81260,6 +81300,16 @@
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
+		"AssetPackageName": "wheel_rl200",
+		"AssetPath": "wheel_rl200.wheel_rl200",
+		"ID": 11551,
+		"Product": "Earth Mover",
+		"Quality": "Limited",
+		"Slot": "Wheels",
+		"Slot Index": 2,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
 		"AssetPackageName": "skin_decveau01",
 		"AssetPath": "skin_decveau01.skin_decveau01",
 		"ID": 11553,
@@ -84713,7 +84763,7 @@
 		"AssetPackageName": "skin_ten_livery03",
 		"AssetPath": "skin_ten_livery03.skin_ten_livery03",
 		"ID": 11966,
-		"Product": "Bugatti Centodieci: Cosmic Chrome",
+		"Product": "Bugatti Centodieci: Cosmo Chrome",
 		"Quality": "Exotic",
 		"Slot": "Decal",
 		"Slot Index": 1,
@@ -85407,6 +85457,16 @@
 		"Quality": "Limited",
 		"Slot": "Decal",
 		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "hat_igloopenguin",
+		"AssetPath": "hat_igloopenguin.hat_igloopenguin",
+		"ID": 12062,
+		"Product": "Chilly Penguin",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
@@ -86447,6 +86507,16 @@
 		"Quality": "Import",
 		"Slot": "Decal",
 		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "wheel_rl246",
+		"AssetPath": "wheel_rl246.wheel_rl246",
+		"ID": 12185,
+		"Product": "Alpha Structure",
+		"Quality": "Limited",
+		"Slot": "Wheels",
+		"Slot Index": 2,
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
@@ -87633,7 +87703,7 @@
 		"AssetPackageName": "Wheel_RL209SE",
 		"AssetPath": "Wheel_RL209SE.Wheel_RL209SE",
 		"ID": 12316,
-		"Product": "Chromium",
+		"Product": "Meticulous: Crystallized",
 		"Quality": "Exotic",
 		"Slot": "Wheels",
 		"Slot Index": 2,
@@ -88730,6 +88800,16 @@
 		"UnlockMethod": "UnlockMethod_DLC"
 	},
 	{
+		"AssetPackageName": "wheel_sport74",
+		"AssetPath": "wheel_sport74.wheel_sport74",
+		"ID": 12445,
+		"Product": "Matrix Glider",
+		"Quality": "Limited",
+		"Slot": "Wheels",
+		"Slot Index": 2,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
 		"AssetPackageName": "wheel_sheepbolt01",
 		"AssetPath": "wheel_sheepbolt01.wheel_sheepbolt01",
 		"ID": 12446,
@@ -89007,6 +89087,16 @@
 		"Quality": "Limited",
 		"Slot": "Topper",
 		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "antenna_curlystraw",
+		"AssetPath": "antenna_curlystraw.antenna_curlystraw",
+		"ID": 12481,
+		"Product": "Curly Straw",
+		"Quality": "Limited",
+		"Slot": "Antenna",
+		"Slot Index": 4,
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
@@ -89730,6 +89820,16 @@
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
+		"AssetPackageName": "hat_crystaluni",
+		"AssetPath": "hat_crystaluni.hat_crystaluni",
+		"ID": 12567,
+		"Product": "Precious Unicorn",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
 		"AssetPackageName": "hat_rpluminousairplane03",
 		"AssetPath": "hat_rpluminousairplane03.hat_rpluminousairplane03",
 		"ID": 12568,
@@ -90150,6 +90250,16 @@
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
+		"AssetPackageName": "wheel_sport72",
+		"AssetPath": "wheel_sport72.wheel_sport72",
+		"ID": 12614,
+		"Product": "Stunner",
+		"Quality": "Limited",
+		"Slot": "Wheels",
+		"Slot Index": 2,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
 		"AssetPackageName": "wheel_sport76",
 		"AssetPath": "wheel_sport76.wheel_sport76",
 		"ID": 12616,
@@ -90383,7 +90493,7 @@
 		"AssetPackageName": "Skin_ScarB_Ramuh01",
 		"AssetPath": "Skin_ScarB_Ramuh01.Skin_ScarB_Ramuh01",
 		"ID": 12644,
-		"Product": "NASCAR Next Gen Chevrolet Camaro: Haas",
+		"Product": "NASCAR Next Gen Chevrolet Camaro: Haas Factory Team",
 		"Quality": "Import",
 		"Slot": "Decal",
 		"Slot Index": 1,
@@ -90423,7 +90533,7 @@
 		"AssetPackageName": "Skin_ScarB_Ramuh05",
 		"AssetPath": "Skin_ScarB_Ramuh05.Skin_ScarB_Ramuh05",
 		"ID": 12648,
-		"Product": "NASCAR Next Gen Chevrolet Camaro: Hendrick Motorsport",
+		"Product": "NASCAR Next Gen Chevrolet Camaro: Hendrick Motorsports",
 		"Quality": "Import",
 		"Slot": "Decal",
 		"Slot Index": 1,
@@ -90433,7 +90543,7 @@
 		"AssetPackageName": "Skin_ScarB_Ramuh06",
 		"AssetPath": "Skin_ScarB_Ramuh06.Skin_ScarB_Ramuh06",
 		"ID": 12649,
-		"Product": "NASCAR Next Gen Chevrolet Camaro: AmeriVet",
+		"Product": "NASCAR Next Gen Chevrolet Camaro: Team AmeriVet",
 		"Quality": "Import",
 		"Slot": "Decal",
 		"Slot Index": 1,
@@ -90477,6 +90587,16 @@
 		"Quality": "Import",
 		"Slot": "Decal",
 		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "wheel_rl269",
+		"AssetPath": "wheel_rl269.wheel_rl269",
+		"ID": 12654,
+		"Product": "Hex Lattice",
+		"Quality": "Limited",
+		"Slot": "Wheels",
+		"Slot Index": 2,
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
@@ -90587,6 +90707,26 @@
 		"Quality": "Limited",
 		"Slot": "Decal",
 		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "explosion_wildancient",
+		"AssetPath": "explosion_wildancient.explosion_wildancient",
+		"ID": 12672,
+		"Product": "Winter Herald",
+		"Quality": "Limited",
+		"Slot": "Goal Explosion",
+		"Slot Index": 15,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "boost_streetart",
+		"AssetPath": "boost_streetart.boost_streetart",
+		"ID": 12673,
+		"Product": "Pop Dot",
+		"Quality": "Limited",
+		"Slot": "Rocket Boost",
+		"Slot Index": 3,
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
@@ -90890,6 +91030,16 @@
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
+		"AssetPackageName": "wheel_s23wheel5",
+		"AssetPath": "wheel_s23wheel5.wheel_s23wheel5",
+		"ID": 12713,
+		"Product": "Sonic Sub",
+		"Quality": "Limited",
+		"Slot": "Wheels",
+		"Slot Index": 2,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
 		"AssetPackageName": "explosion_bigbang",
 		"AssetPath": "explosion_bigbang.explosion_bigbang",
 		"ID": 12714,
@@ -91004,6 +91154,16 @@
 		"AssetPath": "ss_inkyoil.ss_inkyoil",
 		"ID": 12729,
 		"Product": "Plasma",
+		"Quality": "Limited",
+		"Slot": "Trail",
+		"Slot Index": 14,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "ss_lightsheen",
+		"AssetPath": "ss_lightsheen.ss_lightsheen",
+		"ID": 12730,
+		"Product": "Sheenery",
 		"Quality": "Limited",
 		"Slot": "Trail",
 		"Slot Index": 14,
@@ -92293,7 +92453,7 @@
 		"AssetPackageName": "hat_benchriver01",
 		"AssetPath": "hat_benchriver01.hat_benchriver01",
 		"ID": 12874,
-		"Product": "Jynxzi's OG Chair",
+		"Product": "Jynxzi’s OG Chair",
 		"Quality": "Limited",
 		"Slot": "Topper",
 		"Slot Index": 5,
@@ -92981,6 +93141,16 @@
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
+		"AssetPackageName": "wheel_sport72se",
+		"AssetPath": "wheel_sport72se.wheel_sport72se",
+		"ID": 12948,
+		"Product": "Stunner: Inverted",
+		"Quality": "Limited",
+		"Slot": "Wheels",
+		"Slot Index": 2,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
 		"AssetPackageName": "skin_nopilgrim",
 		"AssetPath": "skin_nopilgrim.skin_nopilgrim",
 		"ID": 12950,
@@ -92998,6 +93168,16 @@
 		"Quality": "Exotic",
 		"Slot": "Body",
 		"Slot Index": 0,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "wheel_sport77",
+		"AssetPath": "wheel_sport77.wheel_sport77",
+		"ID": 12952,
+		"Product": "Pilot Vanguard",
+		"Quality": "Limited",
+		"Slot": "Wheels",
+		"Slot Index": 2,
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
@@ -93249,6 +93429,16 @@
 		"Quality": "Limited",
 		"Slot": "Decal",
 		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "explosion_sandskull",
+		"AssetPath": "explosion_sandskull.explosion_sandskull",
+		"ID": 12984,
+		"Product": "Dust Devil",
+		"Quality": "Limited",
+		"Slot": "Goal Explosion",
+		"Slot Index": 15,
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
@@ -93603,7 +93793,7 @@
 		"AssetPackageName": "skin_grain_sunnywave",
 		"AssetPath": "skin_grain_sunnywave.skin_grain_sunnywave",
 		"ID": 13025,
-		"Product": "Fennec: ?INT?Products.skin_grain_sunnywave.Label?",
+		"Product": "Fennec: KawaiiStickers",
 		"Quality": "Limited",
 		"Slot": "Decal",
 		"Slot Index": 1,
@@ -93628,6 +93818,16 @@
 		"Quality": "Limited",
 		"Slot": "Goal Explosion",
 		"Slot Index": 15,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "crateunlocked_luxhigh1",
+		"AssetPath": "crateunlocked_luxhigh1.crateunlocked_luxhigh1",
+		"ID": 13029,
+		"Product": "Legendary Collection II",
+		"Quality": "Limited",
+		"Slot": "Crate",
+		"Slot Index": 11,
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
@@ -93662,10 +93862,30 @@
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
+		"AssetPackageName": "crateunlocked_luxhigh2",
+		"AssetPath": "crateunlocked_luxhigh2.crateunlocked_luxhigh2",
+		"ID": 13033,
+		"Product": "Legendary Collection III",
+		"Quality": "Limited",
+		"Slot": "Crate",
+		"Slot Index": 11,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
 		"AssetPackageName": "ItemContainer",
 		"AssetPath": "ItemContainer.crateunlocked_luxlow2",
 		"ID": 13034,
 		"Product": "Apex Collection",
+		"Quality": "Limited",
+		"Slot": "Crate",
+		"Slot Index": 11,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "crateunlocked_luxmed2",
+		"AssetPath": "crateunlocked_luxmed2.crateunlocked_luxmed2",
+		"ID": 13035,
+		"Product": "Legendary Collection I",
 		"Quality": "Limited",
 		"Slot": "Crate",
 		"Slot Index": 11,
@@ -93746,6 +93966,16 @@
 		"AssetPath": "skin_grain_mvp01.skin_grain_mvp01",
 		"ID": 13043,
 		"Product": "Fennec: Outer Shine",
+		"Quality": "Limited",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_vanquish_onifire",
+		"AssetPath": "skin_vanquish_onifire.skin_vanquish_onifire",
+		"ID": 13044,
+		"Product": "Merc: Oni Fire",
 		"Quality": "Limited",
 		"Slot": "Decal",
 		"Slot Index": 1,
@@ -93880,7 +94110,7 @@
 		"AssetPackageName": "explosion_team01",
 		"AssetPath": "explosion_team01.explosion_team01",
 		"ID": 13057,
-		"Product": "?INT?Products.explosion_team01.Label?",
+		"Product": "Best Buds",
 		"Quality": "Limited",
 		"Slot": "Goal Explosion",
 		"Slot Index": 15,
@@ -93940,7 +94170,7 @@
 		"AssetPackageName": "wheel_hardpointse",
 		"AssetPath": "wheel_hardpointse.wheel_hardpointse",
 		"ID": 13063,
-		"Product": "Drillbit: Remix",
+		"Product": "Drillbit: Remixed",
 		"Quality": "Limited",
 		"Slot": "Wheels",
 		"Slot Index": 2,
@@ -94326,6 +94556,26 @@
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
+		"AssetPackageName": "pack_esportsbanners27",
+		"AssetPath": "pack_esportsbanners27.pack_esportsbanners27",
+		"ID": 13101,
+		"Product": "RLCS Club Championship",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Default"
+	},
+	{
+		"AssetPackageName": "pack_rlcs2027",
+		"AssetPath": "pack_rlcs2027.pack_rlcs2027",
+		"ID": 13102,
+		"Product": "RLCS Club Championship",
+		"Quality": "VeryRare",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Default"
+	},
+	{
 		"AssetPackageName": "engineaudio_revivalline",
 		"AssetPath": "engineaudio_revivalline.engineaudio_revivalline",
 		"ID": 13103,
@@ -94426,6 +94676,86 @@
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
+		"AssetPackageName": "skin_unis25furia",
+		"AssetPath": "skin_unis25furia.skin_unis25furia",
+		"ID": 13114,
+		"Product": "Furia (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_unis25karminecorp",
+		"AssetPath": "skin_unis25karminecorp.skin_unis25karminecorp",
+		"ID": 13115,
+		"Product": "Karmine Corp (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_unis25fut",
+		"AssetPath": "skin_unis25fut.skin_unis25fut",
+		"ID": 13117,
+		"Product": "FUT Esports (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_unis25kcpioneers",
+		"AssetPath": "skin_unis25kcpioneers.skin_unis25kcpioneers",
+		"ID": 13118,
+		"Product": "KC Pioneers (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_unis25ssg",
+		"AssetPath": "skin_unis25ssg.skin_unis25ssg",
+		"ID": 13119,
+		"Product": "Spacestation Gaming (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_unis25wildcard",
+		"AssetPath": "skin_unis25wildcard.skin_unis25wildcard",
+		"ID": 13120,
+		"Product": "Wildcard (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_unis25vitality",
+		"AssetPath": "skin_unis25vitality.skin_unis25vitality",
+		"ID": 13121,
+		"Product": "Team Vitality (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_unis25nrg",
+		"AssetPath": "skin_unis25nrg.skin_unis25nrg",
+		"ID": 13122,
+		"Product": "NRG (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
 		"AssetPackageName": "playerbanner_s24autotournament",
 		"AssetPath": "playerbanner_s24autotournament.playerbanner_s24autotournament",
 		"ID": 13123,
@@ -94433,6 +94763,16 @@
 		"Quality": "Uncommon",
 		"Slot": "Player Banner",
 		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_unis25shopifyrebellion",
+		"AssetPath": "skin_unis25shopifyrebellion.skin_unis25shopifyrebellion",
+		"ID": 13125,
+		"Product": "Shopify Rebellion (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
@@ -94518,6 +94858,16 @@
 		"Quality": "Limited",
 		"Slot": "Wheels",
 		"Slot Index": 2,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "ss_technodreamC",
+		"AssetPath": "ss_technodreamC.ss_technodreamC",
+		"ID": 13135,
+		"Product": "Dreamlink",
+		"Quality": "Limited",
+		"Slot": "Trail",
+		"Slot Index": 14,
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
@@ -94708,10 +95058,30 @@
 		"AssetPackageName": "skin_gellihaha",
 		"AssetPath": "skin_gellihaha.skin_gellihaha",
 		"ID": 13157,
-		"Product": "?INT?Products.skin_gellihaha.Label?",
+		"Product": "Fizz Forward",
 		"Quality": "Limited",
 		"Slot": "Decal",
 		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_unis25nip",
+		"AssetPath": "skin_unis25nip.skin_unis25nip",
+		"ID": 13159,
+		"Product": "Ninjas in Pyjamas (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "ss_filmapocalypseb",
+		"AssetPath": "ss_filmapocalypseb.ss_filmapocalypseb",
+		"ID": 13160,
+		"Product": "Plasma Plume",
+		"Quality": "Limited",
+		"Slot": "Trail",
+		"Slot Index": 14,
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
@@ -94757,6 +95127,16 @@
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
+		"AssetPackageName": "skin_unis25geng",
+		"AssetPath": "skin_unis25geng.skin_unis25geng",
+		"ID": 13169,
+		"Product": "Gen. G (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
 		"AssetPackageName": "wheel_routinebarley01",
 		"AssetPath": "wheel_routinebarley01.wheel_routinebarley01",
 		"CookedAssetPackageName": "p568d898d082ff315b2e9_SF",
@@ -94776,6 +95156,26 @@
 		"Quality": "Import",
 		"Slot": "Decal",
 		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "hat_eggskillet",
+		"AssetPath": "hat_eggskillet.hat_eggskillet",
+		"ID": 13175,
+		"Product": "Fried Egg",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "boost_shantysaucy01",
+		"AssetPath": "boost_shantysaucy01.Actors.boost_shantysaucy01",
+		"ID": 13177,
+		"Product": "Gamma Rip",
+		"Quality": "Limited",
+		"Slot": "Rocket Boost",
+		"Slot Index": 3,
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
@@ -94801,13 +95201,203 @@
 		"UnlockMethod": "UnlockMethod_Default"
 	},
 	{
-		"AssetPackageName": "hat_team01",
-		"AssetPath": "hat_team01.hat_team01",
-		"ID": 13209,
-		"Product": "?INT?Products.hat_team01.Label?",
+		"AssetPackageName": "explosion_technodream",
+		"AssetPath": "explosion_technodream.explosion_technodream",
+		"ID": 13180,
+		"Product": "Fraylo",
+		"Quality": "Limited",
+		"Slot": "Goal Explosion",
+		"Slot Index": 15,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "boost_turbotechnopsp",
+		"AssetPath": "boost_turbotechnopsp.boost_turbotechnopsp",
+		"ID": 13187,
+		"Product": "Spriteful G+W",
+		"Quality": "Premium",
+		"Slot": "Rocket Boost",
+		"Slot Index": 3,
+		"UnlockMethod": "UnlockMethod_DLC"
+	},
+	{
+		"AssetPackageName": "skin_force_filmapocalypse",
+		"AssetPath": "skin_force_filmapocalypse.skin_force_filmapocalypse",
+		"ID": 13188,
+		"Product": "Breakout: Thermal Split",
+		"Quality": "Limited",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_energyribbonpsp",
+		"AssetPath": "skin_energyribbonpsp.skin_energyribbonpsp",
+		"ID": 13189,
+		"Product": "ReHacktive G+W",
+		"Quality": "Premium",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_DLC"
+	},
+	{
+		"AssetPackageName": "hat_presentbow_psp",
+		"AssetPath": "hat_presentbow_psp.hat_presentbow_psp",
+		"ID": 13190,
+		"Product": "Gift Bow G+W",
+		"Quality": "Premium",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_DLC"
+	},
+	{
+		"AssetPackageName": "hat_madonion",
+		"AssetPath": "hat_madonion.hat_madonion",
+		"ID": 13195,
+		"Product": "Angry Onion",
 		"Quality": "Limited",
 		"Slot": "Topper",
 		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "hat_s25rankreward08",
+		"AssetPath": "hat_s25rankreward08.hat_s25rankreward08",
+		"ID": 13196,
+		"Product": "S24 Supersonic Legend",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "hat_s25rankreward09",
+		"AssetPath": "hat_s25rankreward09.hat_s25rankreward09",
+		"ID": 13197,
+		"Product": "S24 Top 100",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "hat_s25rankreward06",
+		"AssetPath": "hat_s25rankreward06.hat_s25rankreward06",
+		"ID": 13199,
+		"Product": "S24 Champion",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "hat_s25rankreward05",
+		"AssetPath": "hat_s25rankreward05.hat_s25rankreward05",
+		"ID": 13202,
+		"Product": "S24 Diamond",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "hat_s25rankreward03",
+		"AssetPath": "hat_s25rankreward03.hat_s25rankreward03",
+		"ID": 13204,
+		"Product": "S24 Gold",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "antenna_fingerhearts",
+		"AssetPath": "antenna_fingerhearts.antenna_fingerhearts",
+		"ID": 13207,
+		"Product": "Heart Hand",
+		"Quality": "Limited",
+		"Slot": "Antenna",
+		"Slot Index": 4,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "hat_s25rankreward07",
+		"AssetPath": "hat_s25rankreward07.hat_s25rankreward07",
+		"ID": 13208,
+		"Product": "S24 Grand Champion",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "hat_team01",
+		"AssetPath": "hat_team01.hat_team01",
+		"ID": 13209,
+		"Product": "Friendly Shark",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "hat_s25rankreward01",
+		"AssetPath": "hat_s25rankreward01.hat_s25rankreward01",
+		"ID": 13210,
+		"Product": "S24 Bronze",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "hat_s25rankreward02",
+		"AssetPath": "hat_s25rankreward02.hat_s25rankreward02",
+		"ID": 13211,
+		"Product": "S24 Silver",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_unis25wolves",
+		"AssetPath": "skin_unis25wolves.skin_unis25wolves",
+		"ID": 13212,
+		"Product": "Wolves Esports (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "hat_s25rankreward04",
+		"AssetPath": "hat_s25rankreward04.hat_s25rankreward04",
+		"ID": 13213,
+		"Product": "S24 Platinum",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "ItemContainer",
+		"AssetPath": "ItemContainer.crateunlocked_AT25",
+		"ID": 13216,
+		"Product": "Accolade Anthology",
+		"Quality": "Rare",
+		"Slot": "Crate",
+		"Slot Index": 11,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "ss_filmapocalypsea",
+		"AssetPath": "ss_filmapocalypsea.ss_filmapocalypsea",
+		"ID": 13218,
+		"Product": "Smokin'",
+		"Quality": "Limited",
+		"Slot": "Trail",
+		"Slot Index": 14,
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
@@ -94833,6 +95423,16 @@
 		"UnlockMethod": "UnlockMethod_Online"
 	},
 	{
+		"AssetPackageName": "skin_unis25faze",
+		"AssetPath": "skin_unis25faze.skin_unis25faze",
+		"ID": 13222,
+		"Product": "FaZe Clan (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
 		"AssetPackageName": "skin_sandtote_treasurehunt01",
 		"AssetPath": "skin_sandtote_treasurehunt01.skin_sandtote_treasurehunt01",
 		"CookedAssetPackageName": "pe52a6efdf972e672a224_SF",
@@ -94841,6 +95441,586 @@
 		"Quality": "Limited",
 		"Slot": "Decal",
 		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_unishantysaucy01",
+		"AssetPath": "skin_unishantysaucy01.skin_unishantysaucy01",
+		"ID": 13224,
+		"Product": "Nike ACG",
+		"Quality": "Limited",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_ogledd",
+		"AssetPath": "skin_ogledd.skin_ogledd",
+		"ID": 13227,
+		"Product": "Funkfire",
+		"Quality": "Limited",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_choice",
+		"AssetPath": "skin_choice.skin_choice",
+		"ID": 13228,
+		"Product": "Funk Rock",
+		"Quality": "Limited",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "explosion_shantysaucy01",
+		"AssetPath": "explosion_shantysaucy01.explosion_shantysaucy01",
+		"ID": 13230,
+		"Product": "The GOAT",
+		"Quality": "Limited",
+		"Slot": "Goal Explosion",
+		"Slot Index": 15,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_unishantysaucy02",
+		"AssetPath": "skin_unishantysaucy02.skin_unishantysaucy02",
+		"ID": 13232,
+		"Product": "Nike ACG Picklejus",
+		"Quality": "Limited",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_octane_shantysaucy01",
+		"AssetPath": "skin_octane_shantysaucy01.skin_octane_shantysaucy01",
+		"ID": 13233,
+		"Product": "Octane: Rough Stock",
+		"Quality": "Limited",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "hat_shantysaucy02",
+		"AssetPath": "hat_shantysaucy02.hat_shantysaucy02",
+		"ID": 13236,
+		"Product": "Nike ACG",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_unifrosty02",
+		"AssetPath": "skin_unifrosty02.skin_unifrosty02",
+		"ID": 13242,
+		"Product": "Polar Tint",
+		"Quality": "Limited",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "hat_s25frostyfest",
+		"AssetPath": "hat_s25frostyfest.hat_s25frostyfest",
+		"ID": 13243,
+		"Product": "Ice Art",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "wheel_sport74se",
+		"AssetPath": "wheel_sport74se.wheel_sport74se",
+		"ID": 13244,
+		"Product": "Matrix Glider: Inverted",
+		"Quality": "Limited",
+		"Slot": "Wheels",
+		"Slot Index": 2,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "wheel_sport77se",
+		"AssetPath": "wheel_sport77se.wheel_sport77se",
+		"ID": 13245,
+		"Product": "Pilot Vanguard: Inverted",
+		"Quality": "Limited",
+		"Slot": "Wheels",
+		"Slot Index": 2,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "wheel_s23wheel5se",
+		"AssetPath": "wheel_s23wheel5se.wheel_s23wheel5se",
+		"ID": 13249,
+		"Product": "Sonic Sub: Remixed",
+		"Quality": "Limited",
+		"Slot": "Wheels",
+		"Slot Index": 2,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "wheel_totakapsp",
+		"AssetPath": "wheel_totakapsp.wheel_totakapsp",
+		"ID": 13251,
+		"Product": "Nipper G+W",
+		"Quality": "Premium",
+		"Slot": "Wheels",
+		"Slot Index": 2,
+		"UnlockMethod": "UnlockMethod_DLC"
+	},
+	{
+		"AssetPackageName": "body_sudswobbly",
+		"AssetPath": "body_sudswobbly.body_sudswobbly",
+		"ID": 13254,
+		"Product": "Colt VT",
+		"Quality": "Limited",
+		"Slot": "Body",
+		"Slot Index": 0,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_sudswobbly_flames",
+		"AssetPath": "skin_sudswobbly_flames.skin_sudswobbly_flames",
+		"ID": 13255,
+		"Product": "Colt VT: Flames",
+		"Quality": "Common",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Default"
+	},
+	{
+		"AssetPackageName": "skin_sudswobbly_lightning",
+		"AssetPath": "skin_sudswobbly_lightning.skin_sudswobbly_lightning",
+		"ID": 13256,
+		"Product": "Colt VT: Lightning",
+		"Quality": "Common",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Default"
+	},
+	{
+		"AssetPackageName": "skin_sudswobbly_stripes",
+		"AssetPath": "skin_sudswobbly_stripes.skin_sudswobbly_stripes",
+		"ID": 13257,
+		"Product": "Colt VT: Stripes",
+		"Quality": "Common",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Default"
+	},
+	{
+		"AssetPackageName": "skin_sudswobbly_wings",
+		"AssetPath": "skin_sudswobbly_wings.skin_sudswobbly_wings",
+		"ID": 13258,
+		"Product": "Colt VT: Wings",
+		"Quality": "Common",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Default"
+	},
+	{
+		"AssetPackageName": "engineaudio_sudswobbly",
+		"AssetPath": "engineaudio_sudswobbly.engineaudio_sudswobbly",
+		"ID": 13264,
+		"Product": "Colt VT",
+		"Quality": "Common",
+		"Slot": "Engine Audio",
+		"Slot Index": 13,
+		"UnlockMethod": "UnlockMethod_Default"
+	},
+	{
+		"AssetPackageName": "Skin_sudswobbly_Livery01",
+		"AssetPath": "Skin_sudswobbly_Livery01.Skin_sudswobbly_Livery01",
+		"ID": 13267,
+		"Product": "Colt VT: Cherry Bomb",
+		"Quality": "Limited",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_grain_shantysaucy01",
+		"AssetPath": "skin_grain_shantysaucy01.skin_grain_shantysaucy01",
+		"ID": 13274,
+		"Product": "Fennec: Rough Stock",
+		"Quality": "Limited",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "Skin_UniS25TwistedMinds",
+		"AssetPath": "Skin_UniS25TwistedMinds.Skin_UniS25TwistedMinds",
+		"ID": 13275,
+		"Product": "Twisted Minds (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "Skin_UniS25Gentlemates",
+		"AssetPath": "Skin_UniS25Gentlemates.Skin_UniS25Gentlemates",
+		"ID": 13276,
+		"Product": "Gentle Mates (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "crateunlocked_winter26A",
+		"AssetPath": "crateunlocked_winter26A.crateunlocked_winter26A",
+		"ID": 13279,
+		"Product": "Frosty Favorites",
+		"Quality": "Limited",
+		"Slot": "Crate",
+		"Slot Index": 11,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "Esportsteam_Wolves",
+		"AssetPath": "Esportsteam_Wolves.Esportsteam_Wolves",
+		"ID": 13291,
+		"Product": "Esports Club Champ",
+		"Quality": "Common",
+		"Slot": null,
+		"Slot Index": 22,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "Hat_ShantySaucey01",
+		"AssetPath": "Hat_ShantySaucey01.Hat_ShantySaucey01",
+		"ID": 13292,
+		"Product": "Nike ACG",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "Skin_UniS25Falcons",
+		"AssetPath": "Skin_UniS25Falcons.Skin_UniS25Falcons",
+		"ID": 13297,
+		"Product": "Falcons (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "Skin_sudswobbly_Livery02",
+		"AssetPath": "Skin_sudswobbly_Livery02.Skin_sudswobbly_Livery02",
+		"ID": 13301,
+		"Product": "Colt VT: Tribe Vibe",
+		"Quality": "Limited",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RLCS25_KarmineCorp",
+		"AssetPath": "PlayerBanner_RLCS25_KarmineCorp.PlayerBanner_RLCS25_KarmineCorp",
+		"ID": 13306,
+		"Product": "Karmine Corp (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RLCS25_NRG",
+		"AssetPath": "PlayerBanner_RLCS25_NRG.PlayerBanner_RLCS25_NRG",
+		"ID": 13307,
+		"Product": "NRG (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RLCS25_ShopifyRebellion",
+		"AssetPath": "PlayerBanner_RLCS25_ShopifyRebellion.PlayerBanner_RLCS25_ShopifyRebellion",
+		"ID": 13308,
+		"Product": "Shopify Rebellion (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RLCS25_SSG",
+		"AssetPath": "PlayerBanner_RLCS25_SSG.PlayerBanner_RLCS25_SSG",
+		"ID": 13309,
+		"Product": "Spacestation Gaming (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RLCS25_FUT",
+		"AssetPath": "PlayerBanner_RLCS25_FUT.PlayerBanner_RLCS25_FUT",
+		"ID": 13310,
+		"Product": "FUT Esports (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RLCS25_GenG",
+		"AssetPath": "PlayerBanner_RLCS25_GenG.PlayerBanner_RLCS25_GenG",
+		"ID": 13311,
+		"Product": "Gen. G (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RLCS25_GentleMates",
+		"AssetPath": "PlayerBanner_RLCS25_GentleMates.PlayerBanner_RLCS25_GentleMates",
+		"ID": 13312,
+		"Product": "Gentle Mates (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RLCS25_NIP",
+		"AssetPath": "PlayerBanner_RLCS25_NIP.PlayerBanner_RLCS25_NIP",
+		"ID": 13313,
+		"Product": "Ninjas in Pyjamas (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "Wheel_ShantySaucy01",
+		"AssetPath": "Wheel_ShantySaucy01.Wheel_ShantySaucy01",
+		"ID": 13315,
+		"Product": "All Conditions Gear",
+		"Quality": "Limited",
+		"Slot": "Wheels",
+		"Slot Index": 2,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "skin_UniS25ManCity",
+		"AssetPath": "skin_UniS25ManCity.skin_UniS25ManCity",
+		"ID": 13316,
+		"Product": "Manchester City (Club Champ)",
+		"Quality": "Exotic",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "Hat_ChibiOctane",
+		"AssetPath": "Hat_ChibiOctane.Hat_ChibiOctane",
+		"ID": 13317,
+		"Product": "Mini Octane",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RL_CS25_Falcons",
+		"AssetPath": "PlayerBanner_RL_CS25_Falcons.PlayerBanner_RL_CS25_Falcons",
+		"ID": 13322,
+		"Product": "Falcons (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RL_CS25_FaZe",
+		"AssetPath": "PlayerBanner_RL_CS25_FaZe.PlayerBanner_RL_CS25_FaZe",
+		"ID": 13323,
+		"Product": "FaZe Clan (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RL_CS25_Furia",
+		"AssetPath": "PlayerBanner_RL_CS25_Furia.PlayerBanner_RL_CS25_Furia",
+		"ID": 13324,
+		"Product": "Furia (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RL_CS25_KC_Pioneers",
+		"AssetPath": "PlayerBanner_RL_CS25_KC_Pioneers.PlayerBanner_RL_CS25_KC_Pioneers",
+		"ID": 13325,
+		"Product": "KC Pioneers (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RL_CS25_ManCity",
+		"AssetPath": "PlayerBanner_RL_CS25_ManCity.PlayerBanner_RL_CS25_ManCity",
+		"ID": 13326,
+		"Product": "Manchester City (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RL_CS25_Twisted_Minds",
+		"AssetPath": "PlayerBanner_RL_CS25_Twisted_Minds.PlayerBanner_RL_CS25_Twisted_Minds",
+		"ID": 13331,
+		"Product": "Twisted Minds (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RL_CS25_Vitality",
+		"AssetPath": "PlayerBanner_RL_CS25_Vitality.PlayerBanner_RL_CS25_Vitality",
+		"ID": 13332,
+		"Product": "Team Vitality (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RL_CS25_Wildcard",
+		"AssetPath": "PlayerBanner_RL_CS25_Wildcard.PlayerBanner_RL_CS25_Wildcard",
+		"ID": 13333,
+		"Product": "Wildcard (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_RL_CS25_Wolves",
+		"AssetPath": "PlayerBanner_RL_CS25_Wolves.PlayerBanner_RL_CS25_Wolves",
+		"ID": 13334,
+		"Product": "Wolves Esports (Club Champ)",
+		"Quality": "VeryRare",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "AvatarBorder_S25RocketPass",
+		"AssetPath": "AvatarBorder_S25RocketPass.AvatarBorder_S25RocketPass",
+		"ID": 13348,
+		"Product": "Rocket League Lifestyle",
+		"Quality": "Limited",
+		"Slot": "Avatar Border",
+		"Slot Index": 20,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_ShantySaucy01",
+		"AssetPath": "PlayerBanner_ShantySaucy01.PlayerBanner_ShantySaucy01",
+		"ID": 13351,
+		"Product": "Nike ACG",
+		"Quality": "Limited",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "PlayerBanner_ShantySaucy02",
+		"AssetPath": "PlayerBanner_ShantySaucy02.PlayerBanner_ShantySaucy02",
+		"ID": 13352,
+		"Product": "Nike ACG Summit",
+		"Quality": "Limited",
+		"Slot": "Player Banner",
+		"Slot Index": 16,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "Anthem_ALLEYCVTLEVELUP_Believe",
+		"AssetPath": "Anthem_ALLEYCVTLEVELUP_Believe.Anthem_ALLEYCVTLEVELUP_Believe",
+		"ID": 13382,
+		"Product": "Believe",
+		"Quality": "Limited",
+		"Slot": "Player Anthem",
+		"Slot Index": 18,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "Anthem_CaseyGibson_NaughtyList",
+		"AssetPath": "Anthem_CaseyGibson_NaughtyList.Anthem_CaseyGibson_NaughtyList",
+		"ID": 13383,
+		"Product": "Naughty List",
+		"Quality": "Limited",
+		"Slot": "Player Anthem",
+		"Slot Index": 18,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "Anthem_DionTimmer_BeUrs",
+		"AssetPath": "Anthem_DionTimmer_BeUrs.Anthem_DionTimmer_BeUrs",
+		"ID": 13384,
+		"Product": "Be Urs",
+		"Quality": "Limited",
+		"Slot": "Player Anthem",
+		"Slot Index": 18,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "Anthem_NitroFun_WorldWideWeb",
+		"AssetPath": "Anthem_NitroFun_WorldWideWeb.Anthem_NitroFun_WorldWideWeb",
+		"ID": 13386,
+		"Product": "World Wide Web",
+		"Quality": "Limited",
+		"Slot": "Player Anthem",
+		"Slot Index": 18,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "Skin_UniFrosty01",
+		"AssetPath": "Skin_UniFrosty01.Skin_UniFrosty01",
+		"ID": 13393,
+		"Product": "Boxing Day",
+		"Quality": "Limited",
+		"Slot": "Decal",
+		"Slot Index": 1,
+		"UnlockMethod": "UnlockMethod_Online"
+	},
+	{
+		"AssetPackageName": "Album_Anthem_Season25",
+		"AssetPath": "Album_Anthem_Season25.Album_Anthem_Season25",
+		"ID": 13395,
+		"Product": "Season 25",
+		"Quality": "Common",
+		"Slot": "Player Anthem",
+		"Slot Index": 18,
+		"UnlockMethod": "UnlockMethod_Default"
+	},
+	{
+		"AssetPackageName": "Hat_BennyIzzy",
+		"AssetPath": "Hat_BennyIzzy.Hat_BennyIzzy",
+		"ID": 13398,
+		"Product": "Benny + Izzy",
+		"Quality": "Limited",
+		"Slot": "Topper",
+		"Slot Index": 5,
 		"UnlockMethod": "UnlockMethod_Online"
 	}
 ]
